@@ -1,0 +1,9 @@
+{
+  "name": "Anti-UAV 20190926_134054_1_1 only - approximate registration",
+  "ir_to_rgb": [1, 0, 0, 0, 1, -0.06, 0, 0, 1],
+  "tolerance": 0.012,
+  "osd": {
+    "rgb": [[0.74, 0, 1, 0.068]],
+    "ir": [[0, 0.10, 0.37, 0.175]]
+  }
+}

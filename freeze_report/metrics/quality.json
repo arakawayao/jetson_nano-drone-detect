@@ -1,0 +1,17 @@
+{
+  "tp": 661,
+  "fp": 2,
+  "fn": 2,
+  "id_changes": 0,
+  "multi_hits": 221,
+  "all_hits": 219,
+  "source": "UAVSwarm-48",
+  "iou": 0.5,
+  "labelled_frames": 221,
+  "unmatched_source_frames_1_based": [
+    485,
+    841
+  ],
+  "rendered": 3520,
+  "same_id_set": true
+}

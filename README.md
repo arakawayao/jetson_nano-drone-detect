@@ -1,5 +1,38 @@
-# jetson_nano-drone-detect
-# 项目 2 · Jetson Xavier NX 双路无人机检测与跟踪
+# YOLOv8 无人机检测与跟踪：Jetson Xavier NX 板端推理
+
+本项目在 **Jetson Xavier NX** 上运行 YOLOv8，使用 NVDEC 硬件解码、TensorRT FP16 推理、可见光与红外决策级融合和统一多目标跟踪。仓库名沿用 `jetson_nano-drone-detect`，下列数据均来自 Xavier NX，未在 Jetson Nano 上验证。
+
+[板端报告 PDF](freeze_report/NX_Board_Report_v1.1.pdf) · [报告 Word](freeze_report/NX_Board_Report_v1.1.docx) · [课堂 PPTX（内嵌三机回放）](freeze_report/classroom/NX_YOLOv8_Class_v1.pptx) · [课件预览 PDF](freeze_report/classroom/NX_YOLOv8_Class_v1.pdf) · [检测质量明细 CSV](freeze_report/NX_Board_Quality_v1.1.csv)
+
+![三机样片的板端轨迹与计时](freeze_report/metrics/annotated.jpg)
+
+## 冻结版实测
+
+| 板端任务 | 全段吞吐 | 稳定段吞吐 | 记录 |
+| --- | ---: | ---: | --- |
+| 可见光三机补帧视频，960×448 | 223.27 帧/秒 | 227.83 帧/秒 | [三轮计时](freeze_report/metrics/baseline.json) |
+| 8 段可见光多机视频 | 172.41 帧/秒 | 224.34 帧/秒 | [汇总](freeze_report/metrics/summary.json) |
+| 1080p 可见光单路 | 123.63 帧/秒 | 127.20 帧/秒 | [逐轮数据](freeze_report/metrics/results.json) |
+| 同步可见光与红外单目标 | 84.18 对/秒 | 87.30 对/秒 | 每对执行两次检测、一次融合和轨迹更新 |
+
+全段吞吐为总处理量除以总耗时，从打开本地视频前计到末帧跟踪完成，不含引擎加载、预热、绘框和保存。稳定段剔除各片开头 `min(100, 帧数 // 5)` 帧及其耗时。三机压测片由 UAVSwarm-48 的 30 FPS 原片补帧并往复播放生成，120 FPS 是播放帧率。[精度复核](freeze_report/metrics/quality.json)只计算首轮正向播放的 221 个原始标注时刻，换号 0 次。另用 8 段 JPEG 共 1,307 帧评估，精确率 68.66%，召回率 37.52%，密集小目标仍容易漏检。
+
+## NX 本地运行
+
+从仓库根目录运行。需要 Jetson 上的 CUDA、TensorRT 8.5、OpenCV 4、GStreamer 开发包和 NVIDIA 视频插件，以及 g++、pkg-config、Python 3。仓库只提供源码和精选测试记录，不含权重、TensorRT 引擎、原始数据集或开发板二进制。历史实验文档中 `runs/` 等路径指向原实验机上的本地文件。
+
+`live/local_node.py` 从**仓库上一级目录**读取兼容本项目输出格式的 `mixed_fp16.engine` 和对应素材。三机样片为 `../videos/swarm48_120.mp4`（3,520 帧），单路与双光样片位于 `../videos/20190926_134054_1_1/`，文件名为 `visible_h264.mp4` 和 `infrared_h264.mp4`（各 1,000 帧）。`live/sample.json` 中的配准只适用于这组双光样片。
+
+```bash
+g++ -O3 -pthread -std=c++17 -mcpu=native -shared -fPIC -DNX_STREAM_NVDEC live/local_video.cpp \
+  -I/usr/local/cuda/include -L/usr/local/cuda/lib64 -lcudart -lnvinfer \
+  $(pkg-config --cflags --libs opencv4 gstreamer-app-1.0 gstreamer-video-1.0) -o live/engine.so
+python3 -B -u live/local_node.py hfr
+python3 -B -u live/local_node.py visible
+python3 -B -u live/local_node.py dual
+```
+
+每条命令单独运行三轮，输出 JSON 统计。核对 `status`、`nx_frames`、`full_fps` 和 `steady_fps`。需要统一双光 ID 时用 `live/local_node.py dual`；早期的 `run.py --mode dual` 只对两路独立跟踪。下方旧版实验命令中的目录、SSH 账号、链路本地地址均为原部署配置，迁移时需按实际环境调整。
 
 ## 双光决策级融合与 Windows 实时服务
 
@@ -58,7 +91,7 @@ python3 -B run.py --single
 
 ## 在同型号开发板上复现
 
-工程包包含三份 ONNX、源代码和测试记录。板端实测环境为 L4T 35.6.4、TensorRT 8.5、CUDA、带 GStreamer 的 OpenCV 4、NVIDIA 视频插件、FFmpeg、Python 3、g++ 和 pkg-config。解压到新建目录后执行下方命令。setup.sh 在目标板构建 FP32 引擎，不更改其他环境。首次需要数分钟。
+以下是早期 FP32 实验记录，需要另备原工程包中的三份 ONNX 和 `get_pair.py`。板端实测环境为 L4T 35.6.4、TensorRT 8.5、CUDA、带 GStreamer 的 OpenCV 4、NVIDIA 视频插件、FFmpeg、Python 3、g++ 和 pkg-config。`setup.sh` 在目标板构建 FP32 引擎，不能替代上面的冻结版 FP16 引擎。
 
 ```bash
 bash setup.sh
@@ -72,6 +105,8 @@ python3 -B run.py --single
 下载步骤要求能访问公开的 [Anti-UAV 配对视频镜像](https://huggingface.co/datasets/CornBac0n/Anti-UAV-RGBT/tree/main/test/20190926_134054_1_1)。已有 pairs 子目录和原片时可跳过下载。视频从 MPEG-4 转为 H.264 以适配硬解码。当前实验板已备好视频和引擎，无需重复构建或转码。模型输出的是 3549 个网格上的四边距离和分数，须搭配本工程的解码器。
 
 ## 训练与复查
+
+以下保留原训练环境的记录。训练、导出和历史复算脚本及其数据不随本次推理源码发布。
 
 Windows 端在 Nvidia/nx_multimodal_03 运行。prepare.py 使用相邻 lab_delivery/data 中已转换的 Anti-UAV410 派生红外集和 DUT RGB 集。原始图像按最长边 416 等比缩放，按缩放后像素去重，优先保留测试集，其次验证集，最后训练集。原始文件保持不变。experiment.py 从上一级 yolov8n.pt 出发，三组均未继承旧小样本权重。
 

@@ -1,0 +1,538 @@
+{
+  "uav06": {
+    "frames": 228,
+    "seconds": 1.9457717629993567,
+    "fps": 117.1771552736195,
+    "steady_frames": 183,
+    "steady_seconds": 0.8951619660001597,
+    "steady_fps": 204.43227812470235,
+    "graph_ms": 4.4142207764742665,
+    "tracking_ms": 3.0169894958625694,
+    "rounds": [
+      {
+        "frames": 76,
+        "seconds": 0.7979760250018444,
+        "fps": 95.24095664380937,
+        "steady_frames": 61,
+        "steady_seconds": 0.29912627700105077,
+        "steady_fps": 203.9272531038312,
+        "graph_ms": 4.489344007090518,
+        "tracking_ms": 3.1142285266756327
+      },
+      {
+        "frames": 76,
+        "seconds": 0.5775162619975163,
+        "fps": 131.5980258930386,
+        "steady_frames": 61,
+        "steady_seconds": 0.29896731799817644,
+        "steady_fps": 204.0356799145921,
+        "graph_ms": 4.380299373676903,
+        "tracking_ms": 3.029971223823898
+      },
+      {
+        "frames": 76,
+        "seconds": 0.5702794759999961,
+        "fps": 133.267990868394,
+        "steady_frames": 61,
+        "steady_seconds": 0.29706837100093253,
+        "steady_fps": 205.33993502730897,
+        "graph_ms": 4.373018948655379,
+        "tracking_ms": 2.906768737088178
+      }
+    ],
+    "best_full_round": 133.267990868394,
+    "best_steady_round": 205.33993502730897,
+    "repeatable_tracks": true
+  },
+  "swarm": {
+    "frames": 3921,
+    "seconds": 22.74171581400151,
+    "fps": 172.41443135024744,
+    "steady_frames": 3144,
+    "steady_seconds": 14.014553901986801,
+    "steady_fps": 224.33821454383107,
+    "graph_ms": 4.409844705323363,
+    "tracking_ms": 1.1039359500098513,
+    "rounds": [
+      {
+        "frames": 1307,
+        "seconds": 7.7327767240130925,
+        "fps": 169.02078601872574,
+        "steady_frames": 1048,
+        "steady_seconds": 4.6708577099998365,
+        "steady_fps": 224.36992626778962,
+        "graph_ms": 4.411884484075825,
+        "tracking_ms": 1.1118461728790225
+      },
+      {
+        "frames": 1307,
+        "seconds": 7.509713205989101,
+        "fps": 174.04126684327295,
+        "steady_frames": 1048,
+        "steady_seconds": 4.67251403399132,
+        "steady_fps": 224.2903910777097,
+        "graph_ms": 4.4091966354673655,
+        "tracking_ms": 1.1138996022322138
+      },
+      {
+        "frames": 1307,
+        "seconds": 7.499225883999316,
+        "fps": 174.28465553873684,
+        "steady_frames": 1048,
+        "steady_seconds": 4.671182157995645,
+        "steady_fps": 224.35434212432548,
+        "graph_ms": 4.408452996426898,
+        "tracking_ms": 1.0860620749183176
+      }
+    ],
+    "best_full_round": 174.28465553873684,
+    "best_steady_round": 224.36992626778962,
+    "best100": {
+      "name": "uav70",
+      "rep": 1,
+      "best100_fps": 228.5440294076339,
+      "best100_start": 207
+    }
+  },
+  "uav08": {
+    "frames": 345,
+    "seconds": 2.1412956530039082,
+    "fps": 161.11740549046468,
+    "steady_frames": 276,
+    "steady_seconds": 1.208332326998061,
+    "steady_fps": 228.4139833332812,
+    "graph_ms": 4.365871768066849,
+    "tracking_ms": 2.345642440512007,
+    "rounds": [
+      {
+        "frames": 115,
+        "seconds": 0.715176177000103,
+        "fps": 160.79953960768387,
+        "steady_frames": 92,
+        "steady_seconds": 0.40265158499823883,
+        "steady_fps": 228.48537899187062,
+        "graph_ms": 4.364314705392589,
+        "tracking_ms": 2.384391234575204
+      },
+      {
+        "frames": 115,
+        "seconds": 0.7139784690007218,
+        "fps": 161.0692828888146,
+        "steady_frames": 92,
+        "steady_seconds": 0.40332372300326824,
+        "steady_fps": 228.1046086625916,
+        "graph_ms": 4.364258795199187,
+        "tracking_ms": 2.365769147834963
+      },
+      {
+        "frames": 115,
+        "seconds": 0.7121410070030834,
+        "fps": 161.484872896109,
+        "steady_frames": 92,
+        "steady_seconds": 0.40235701899655396,
+        "steady_fps": 228.65265338092175,
+        "graph_ms": 4.36904180360877,
+        "tracking_ms": 2.286766939125854
+      }
+    ],
+    "best_full_round": 161.484872896109,
+    "best_steady_round": 228.65265338092175,
+    "repeatable_tracks": true
+  },
+  "uav10": {
+    "frames": 174,
+    "seconds": 1.3988757570041344,
+    "fps": 124.38559974235493,
+    "steady_frames": 141,
+    "steady_seconds": 0.61859230799746,
+    "steady_fps": 227.93687890567654,
+    "graph_ms": 4.395364054318132,
+    "tracking_ms": 1.8642397759092206,
+    "rounds": [
+      {
+        "frames": 58,
+        "seconds": 0.46647724600188667,
+        "fps": 124.33618251931932,
+        "steady_frames": 47,
+        "steady_seconds": 0.2060360169998603,
+        "steady_fps": 228.11545614392202,
+        "graph_ms": 4.389949782141324,
+        "tracking_ms": 1.8176653621625958
+      },
+      {
+        "frames": 58,
+        "seconds": 0.4676300170031027,
+        "fps": 124.02967707612999,
+        "steady_frames": 47,
+        "steady_seconds": 0.20610180299991043,
+        "steady_fps": 228.0426435668805,
+        "graph_ms": 4.3977451160036285,
+        "tracking_ms": 1.93868520665123
+      },
+      {
+        "frames": 58,
+        "seconds": 0.464768493999145,
+        "fps": 124.7933126897941,
+        "steady_frames": 47,
+        "steady_seconds": 0.20645448799768928,
+        "steady_fps": 227.65307964884755,
+        "graph_ms": 4.398397264809444,
+        "tracking_ms": 1.836368758913836
+      }
+    ],
+    "best_full_round": 124.7933126897941,
+    "best_steady_round": 228.11545614392202,
+    "repeatable_tracks": true
+  },
+  "uav12": {
+    "frames": 348,
+    "seconds": 2.2310803170039435,
+    "fps": 155.97824845109997,
+    "steady_frames": 279,
+    "steady_seconds": 1.2935670270017,
+    "steady_fps": 215.68267757000686,
+    "graph_ms": 4.396491589217351,
+    "tracking_ms": 2.2502538101654297,
+    "rounds": [
+      {
+        "frames": 116,
+        "seconds": 0.7434219729984761,
+        "fps": 156.0352050560628,
+        "steady_frames": 93,
+        "steady_seconds": 0.43142161300056614,
+        "steady_fps": 215.5663907359179,
+        "graph_ms": 4.4040281320440355,
+        "tracking_ms": 2.2548699221104096
+      },
+      {
+        "frames": 116,
+        "seconds": 0.745927259005839,
+        "fps": 155.51114213817996,
+        "steady_frames": 93,
+        "steady_seconds": 0.4307527199998731,
+        "steady_fps": 215.9011323248926,
+        "graph_ms": 4.38942289352417,
+        "tracking_ms": 2.281867430955854
+      },
+      {
+        "frames": 116,
+        "seconds": 0.7417310849996284,
+        "fps": 156.39091086503151,
+        "steady_frames": 93,
+        "steady_seconds": 0.4313926940012607,
+        "steady_fps": 215.58084152377467,
+        "graph_ms": 4.3960237420838455,
+        "tracking_ms": 2.214024077430026
+      }
+    ],
+    "best_full_round": 156.39091086503151,
+    "best_steady_round": 215.9011323248926,
+    "repeatable_tracks": true
+  },
+  "uav34": {
+    "frames": 528,
+    "seconds": 2.980060843998217,
+    "fps": 177.1775905392608,
+    "steady_frames": 423,
+    "steady_seconds": 1.8728760539961513,
+    "steady_fps": 225.8558429947598,
+    "graph_ms": 4.432123031580087,
+    "tracking_ms": 0.6720897917644337,
+    "rounds": [
+      {
+        "frames": 176,
+        "seconds": 1.000170485000126,
+        "fps": 175.96999975456967,
+        "steady_frames": 141,
+        "steady_seconds": 0.6250507119984832,
+        "steady_fps": 225.58169648216025,
+        "graph_ms": 4.434833098541606,
+        "tracking_ms": 0.6728585172326844
+      },
+      {
+        "frames": 176,
+        "seconds": 0.9885611789941322,
+        "fps": 178.0365279760239,
+        "steady_frames": 141,
+        "steady_seconds": 0.6231234489969211,
+        "steady_fps": 226.27939973527893,
+        "graph_ms": 4.425024005499753,
+        "tracking_ms": 0.6614705739180367
+      },
+      {
+        "frames": 176,
+        "seconds": 0.9913291800039588,
+        "fps": 177.53941228613604,
+        "steady_frames": 141,
+        "steady_seconds": 0.6247018930007471,
+        "steady_fps": 225.70765605128616,
+        "graph_ms": 4.436511990698901,
+        "tracking_ms": 0.6819402841425802
+      }
+    ],
+    "best_full_round": 178.0365279760239,
+    "best_steady_round": 226.27939973527893,
+    "best100": {
+      "name": "uav34",
+      "rep": 2,
+      "best100_fps": 226.39291962329182,
+      "best100_start": 76
+    },
+    "repeatable_tracks": true
+  },
+  "uav46": {
+    "frames": 714,
+    "seconds": 3.816443576994061,
+    "fps": 187.0851712060071,
+    "steady_frames": 573,
+    "steady_seconds": 2.5493061679953826,
+    "steady_fps": 224.76703943746855,
+    "graph_ms": 4.448353346656351,
+    "tracking_ms": 0.7448045671531893,
+    "rounds": [
+      {
+        "frames": 238,
+        "seconds": 1.2728855290042702,
+        "fps": 186.97675052223929,
+        "steady_frames": 191,
+        "steady_seconds": 0.8503385730000446,
+        "steady_fps": 224.6164128790968,
+        "graph_ms": 4.4471577856721,
+        "tracking_ms": 0.7532685335374343
+      },
+      {
+        "frames": 238,
+        "seconds": 1.2707973739961744,
+        "fps": 187.2839878883134,
+        "steady_frames": 191,
+        "steady_seconds": 0.8487088280016906,
+        "steady_fps": 225.0477356877682,
+        "graph_ms": 4.445379221138834,
+        "tracking_ms": 0.7425748192895489
+      },
+      {
+        "frames": 238,
+        "seconds": 1.2727606739936164,
+        "fps": 186.9950925284432,
+        "steady_frames": 191,
+        "steady_seconds": 0.8502587669936474,
+        "steady_fps": 224.63749556542592,
+        "graph_ms": 4.452523033158118,
+        "tracking_ms": 0.7385703486325845
+      }
+    ],
+    "best_full_round": 187.2839878883134,
+    "best_steady_round": 225.0477356877682,
+    "best100": {
+      "name": "uav46",
+      "rep": 2,
+      "best100_fps": 225.21633273027848,
+      "best100_start": 137
+    },
+    "repeatable_tracks": true
+  },
+  "uav48": {
+    "frames": 663,
+    "seconds": 3.558705552997708,
+    "fps": 186.3036967027283,
+    "steady_frames": 531,
+    "steady_seconds": 2.3416895600021235,
+    "steady_fps": 226.75934892049418,
+    "graph_ms": 4.415051057507729,
+    "tracking_ms": 0.6650511011350296,
+    "rounds": [
+      {
+        "frames": 221,
+        "seconds": 1.1830894450031337,
+        "fps": 186.7990631929056,
+        "steady_frames": 177,
+        "steady_seconds": 0.7782054920025985,
+        "steady_fps": 227.44635166287028,
+        "graph_ms": 4.4042861084053415,
+        "tracking_ms": 0.6563687059731745
+      },
+      {
+        "frames": 221,
+        "seconds": 1.1881988269960857,
+        "fps": 185.99580724946134,
+        "steady_frames": 177,
+        "steady_seconds": 0.7832233169974643,
+        "steady_fps": 225.9891861730325,
+        "graph_ms": 4.42854850432452,
+        "tracking_ms": 0.678737384975125
+      },
+      {
+        "frames": 221,
+        "seconds": 1.1874172809984884,
+        "fps": 186.1182278012352,
+        "steady_frames": 177,
+        "steady_seconds": 0.7802607510020607,
+        "steady_fps": 226.84724276171175,
+        "graph_ms": 4.412318559793325,
+        "tracking_ms": 0.6600472124567892
+      }
+    ],
+    "best_full_round": 186.7990631929056,
+    "best_steady_round": 227.44635166287028,
+    "best100": {
+      "name": "uav48",
+      "rep": 1,
+      "best100_fps": 227.73335006206153,
+      "best100_start": 62
+    },
+    "repeatable_tracks": true
+  },
+  "uav70": {
+    "frames": 921,
+    "seconds": 4.66948235000018,
+    "fps": 197.23813711384184,
+    "steady_frames": 738,
+    "steady_seconds": 3.235028491995763,
+    "steady_fps": 228.12782076757256,
+    "graph_ms": 4.3866411213248355,
+    "tracking_ms": 0.43036244838004556,
+    "rounds": [
+      {
+        "frames": 307,
+        "seconds": 1.5535798440032522,
+        "fps": 197.60812499274246,
+        "steady_frames": 246,
+        "steady_seconds": 1.0780274409989943,
+        "steady_fps": 228.19456225718608,
+        "graph_ms": 4.382608879660939,
+        "tracking_ms": 0.4317543711537929
+      },
+      {
+        "frames": 307,
+        "seconds": 1.5571038189955289,
+        "fps": 197.16090619958948,
+        "steady_frames": 246,
+        "steady_seconds": 1.0783128759940155,
+        "steady_fps": 228.13415797639541,
+        "graph_ms": 4.391763899924312,
+        "tracking_ms": 0.4339822835479681
+      },
+      {
+        "frames": 307,
+        "seconds": 1.5587986870013992,
+        "fps": 196.94653489256143,
+        "steady_frames": 246,
+        "steady_seconds": 1.0786881750027533,
+        "steady_fps": 228.054785155471,
+        "graph_ms": 4.385550584389255,
+        "tracking_ms": 0.4253506904383757
+      }
+    ],
+    "best_full_round": 197.60812499274246,
+    "best_steady_round": 228.19456225718608,
+    "best100": {
+      "name": "uav70",
+      "rep": 1,
+      "best100_fps": 228.5440294076339,
+      "best100_start": 207
+    },
+    "repeatable_tracks": true
+  },
+  "visible": {
+    "frames": 3000,
+    "seconds": 24.266423121000116,
+    "fps": 123.6276143806215,
+    "steady_frames": 2700,
+    "steady_seconds": 21.227079203992616,
+    "steady_fps": 127.19602042527617,
+    "graph_ms": 4.550418484369914,
+    "tracking_ms": 0.356107298983261,
+    "rounds": [
+      {
+        "frames": 1000,
+        "seconds": 8.057647061999887,
+        "fps": 124.1057088136847,
+        "steady_frames": 900,
+        "steady_seconds": 7.043305859995598,
+        "steady_fps": 127.78090542848616,
+        "graph_ms": 4.554794109344482,
+        "tracking_ms": 0.35921553613297874
+      },
+      {
+        "frames": 1000,
+        "seconds": 8.100816780999594,
+        "fps": 123.44434234650173,
+        "steady_frames": 900,
+        "steady_seconds": 7.0884501859982265,
+        "steady_fps": 126.96710513361081,
+        "graph_ms": 4.534786052703858,
+        "tracking_ms": 0.35166522092185915
+      },
+      {
+        "frames": 1000,
+        "seconds": 8.107959278000635,
+        "fps": 123.33559724619052,
+        "steady_frames": 900,
+        "steady_seconds": 7.095323157998791,
+        "steady_fps": 126.84411688640289,
+        "graph_ms": 4.561675291061402,
+        "tracking_ms": 0.3574411398949451
+      }
+    ],
+    "best_full_round": 124.1057088136847,
+    "best_steady_round": 127.78090542848616,
+    "best100": {
+      "name": "visible",
+      "rep": 1,
+      "best100_fps": 128.5075270108498,
+      "best100_start": 689
+    },
+    "repeatable_tracks": true
+  },
+  "dual": {
+    "frames": 3000,
+    "seconds": 35.63585052000417,
+    "fps": 84.184885620057,
+    "steady_frames": 2700,
+    "steady_seconds": 30.927993420998973,
+    "steady_fps": 87.29955297283526,
+    "graph_ms": 8.96455673122406,
+    "tracking_ms": 0.5320002867277557,
+    "rounds": [
+      {
+        "frames": 1000,
+        "seconds": 11.906540796000627,
+        "fps": 83.98745001872392,
+        "steady_frames": 900,
+        "steady_seconds": 10.316684131001239,
+        "steady_fps": 87.23733212840496,
+        "graph_ms": 8.967034336090087,
+        "tracking_ms": 0.5391521940400708
+      },
+      {
+        "frames": 1000,
+        "seconds": 11.869245185000182,
+        "fps": 84.2513558708649,
+        "steady_frames": 900,
+        "steady_seconds": 10.324032907999936,
+        "steady_fps": 87.17523549373847,
+        "graph_ms": 8.959920409679413,
+        "tracking_ms": 0.5301984251782415
+      },
+      {
+        "frames": 1000,
+        "seconds": 11.86006453900336,
+        "fps": 84.31657321183795,
+        "steady_frames": 900,
+        "steady_seconds": 10.287276381997799,
+        "steady_fps": 87.48671335154886,
+        "graph_ms": 8.96671544790268,
+        "tracking_ms": 0.5266502409649547
+      }
+    ],
+    "best_full_round": 84.31657321183795,
+    "best_steady_round": 87.48671335154886,
+    "best100": {
+      "name": "dual",
+      "rep": 1,
+      "best100_fps": 88.30637155278582,
+      "best100_start": 446
+    },
+    "repeatable_tracks": true
+  }
+}

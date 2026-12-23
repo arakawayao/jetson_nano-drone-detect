@@ -1,0 +1,53 @@
+[
+  {
+    "op": "end",
+    "clip": "hfr",
+    "nx_frames": 3520,
+    "source_fps": 120,
+    "seconds": 15.965579761999834,
+    "status": "complete",
+    "open_ms": 380.55450200045016,
+    "full_fps": 220.4742986144518,
+    "warm": 100,
+    "steady_fps": 227.86128962218993,
+    "peak": 3,
+    "multi": 3520,
+    "three": 3520,
+    "graph_ms": 4.425568853454156,
+    "tracking_ms": 0.614072765026983
+  },
+  {
+    "op": "end",
+    "clip": "hfr",
+    "nx_frames": 3520,
+    "source_fps": 120,
+    "seconds": 15.66859016399394,
+    "status": "complete",
+    "open_ms": 215.49791399593232,
+    "full_fps": 224.65326893857235,
+    "warm": 100,
+    "steady_fps": 227.84170958489173,
+    "peak": 3,
+    "multi": 3520,
+    "three": 3520,
+    "graph_ms": 4.388542562181299,
+    "tracking_ms": 0.6066638665557051
+  },
+  {
+    "op": "end",
+    "clip": "hfr",
+    "nx_frames": 3520,
+    "source_fps": 120,
+    "seconds": 15.662612567000906,
+    "status": "complete",
+    "open_ms": 206.88334599981317,
+    "full_fps": 224.7390072979385,
+    "warm": 100,
+    "steady_fps": 227.78856806345328,
+    "peak": 3,
+    "multi": 3520,
+    "three": 3520,
+    "graph_ms": 4.38932829268954,
+    "tracking_ms": 0.6005365381642233
+  }
+]
